@@ -1,527 +1,87 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Jacyn - Capstone1: Web Portfolio</title>
-
-	<!-- Favicon -->
-	<link rel="icon" type="image/jpg" href="./images/jacyn.jpg" class="rounded-circle">
-
-	<!-- Bootstrap Link -->
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-
-	<!-- Plain CSS Link -->
-	<link rel="stylesheet" type="text/css" href="./index.css">
-
-	<!-- GOOGLE FONTS -->
-	<link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jacyn Raquel’s work in IT support, automation, software QA and web development. Practical troubleshooting, thoughtful improvements and selected projects.">
+  <meta name="theme-color" content="#2d750c">
+  <title>Jacyn Raquel | IT Support, Automation &amp; QA</title>
+  <link rel="stylesheet" href="./index.css">
 </head>
-
 <body>
-	<!-- START OVERALL CONTAINER -->
-	<div class="p-0">
-		<!-- NAVBAR -->
-		<!-- START SIDEBAR NAVBAR -->
-		<aside class="container-fluid d-none d-md-inline-block col-2 position-fixed shadow h-100 rounded-3">
-			<!-- SIDEBAR CONTENT -->
-			<content>
-				<div class="p-3 text-center">
-					<img src="./images/jacyn.jpg" class="img-fluid rounded-circle w-50"/>
-					<p class="m-0" id="name-sidebar">Jacyn Raquel</p>
-					<p class="m-0" id="job-title-sidebar">Web Developer</p>
-				</div>
-				<ul class="list-unstyled text-start">
-					<!-- Home -->
-					<li>
-						<div class="m-0 nav-link d-flex h-25 gap-3">
-							<img src="./images/home.png" class="img-fluid">
-							<a href="#landing" class="link-line-remove">Home</a>
-						</div>
-					</li>
-					<!-- Projects -->
-					<li>
-						<div class="m-0 nav-link d-flex h-25 gap-3">
-							<img src="./images/project.png" class="img-fluid">
-							<a href="#projects" class="link-line-remove">Projects</a>
-						</div>
-					</li>
-					<!-- Tools -->
-					<li>
-						<div class="m-0 nav-link d-flex h-25 gap-3">
-							<img src="./images/tools.png" class="img-fluid">
-							<a href="#tools" class="link-line-remove">Tools</a>
-						</div>
-					</li>
-					<!-- Contact -->
-					<li>
-						<div class="m-0 nav-link d-flex h-25 gap-3">
-							<img src="./images/contactme.png" class="img-fluid">
-							<a href="#contact" class="link-line-remove">Contact Me</a>
-						</div>
-					</li>
-				</ul>
-			</content>
-		</aside>
-		<!-- END SIDEBAR -->
-		<!-- START MOBILE NAVBAR -->
-		<nav class="navbar navbar-expand-lg navbar-light bg-light d-md-none d-sm-inline-block w-100">
-			<div class="container-fluid">
-				<a class="navbar-brand" href="#home">Jacyn Raquel</a>
-				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-					<span class="navbar-toggler-icon"></span>
-				</button>
-				<div class="collapse navbar-collapse" id="navbarNav">
-					<ul class="navbar-nav">
-						<li class="nav-item">
-							<a class="nav-link active" aria-current="page" href="#landing">Home</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="#projects">Projects</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="#tools">Tools</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="#contact">Contact Me</a>
-						</li>
-					</ul>
-				</div>
-			</div>
-		</nav>
-		<!-- END MOBILE NAVBAR -->
-		<!-- END NAVBAR -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar" aria-label="Portfolio sidebar">
+    <a class="identity" href="#home" aria-label="Jacyn Raquel — home">
+      <img src="./images/jacyn.jpg" alt="Jacyn Raquel" width="84" height="84">
+      <span class="identity-name">Jacyn Raquel<span class="green-dot">.</span></span>
+      <span class="identity-role">IT Support · Automation · QA</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#home"><span aria-hidden="true">⌂</span> Home</a>
+      <a href="#support"><span aria-hidden="true">⊞</span> IT support &amp; QA</a>
+      <a href="#projects"><span aria-hidden="true">◇</span> Projects</a>
+      <a href="#tools"><span aria-hidden="true">⌘</span> Tools &amp; skills</a>
+      <a href="#contact"><span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span> Contact</a>
+    </nav>
+    <div class="sidebar-bottom"><span class="status-dot" aria-hidden="true"></span> Based in the Philippines<br><span class="sidebar-note">Open to remote opportunities</span></div>
+  </aside>
+  <header class="mobile-header">
+    <a href="#home" class="mobile-brand">Jacyn Raquel<span class="green-dot">.</span></a>
+    <details class="mobile-menu">
+      <summary>Menu <span aria-hidden="true">☰</span></summary>
+      <nav aria-label="Mobile navigation"><a href="#support">IT support &amp; QA</a><a href="#projects">Projects</a><a href="#tools">Tools &amp; skills</a><a href="#contact">Contact</a></nav>
+    </details>
+  </header>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Hi, I’m Jacyn Raquel</p>
+        <h1 id="hero-title">IT support,<br>with an eye for<br><span>a better way.</span></h1>
+        <p class="hero-description">I troubleshoot systems, test software, and build automations that make everyday work easier. I like understanding why a problem happens, finding a practical fix, and thinking through what a change will affect.</p>
+        <div class="hero-actions"><a class="button" href="#projects">See my work <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a><a class="text-link" href="#contact">Let’s connect</a></div>
+        <p class="hero-caption">IT support · Software QA · Automation · Web development</p>
+      </div>
+      <div class="hero-portrait"><div class="portrait-circle"></div><img src="./images/jacyn-banner.png" alt="Jacyn, pictured against the portfolio’s green background" width="659" height="565"><span class="portrait-note">Curious about the problem.<br>Careful about the outcome.</span></div>
+    </section>
 
-		<div class="container-fluid p-0">
-			<!-- START: HERO SECTION -->
-			<section id="landing" class="container-fluid col-10 offset-md-2 h-100 px-0 px-md-5 pt-3 position-relative">
-				<hero class="container-fluid col-sm-12 m-0">
-					<!-- Hero title and texts -->
-					<div class="row px-5 pt-5 mb-5">
-						<div class="col-md-6 col-sm-12 order-1">
-							<!-- Hero Texts -->
+    <section class="section support-section" id="support" aria-labelledby="support-title">
+      <div class="section-heading"><p class="eyebrow">How I contribute</p><h2 id="support-title">Practical support.<br>Thoughtful improvements.</h2><p>My work brings together IT administration, software quality assurance, and an interest in making processes easier to maintain.</p></div>
+      <div class="support-grid">
+        <article class="support-card"><span class="card-number">01 / IT OPERATIONS</span><h3>Investigate the issue.<br>Find a workable fix.</h3><p>Support hosting and access issues, DNS records, HTTPS/SSL certificates, and deployment troubleshooting. Document the steps taken and coordinate with technical teams when a fix needs deeper investigation.</p><div class="card-footer-label">Troubleshooting · Documentation · Follow-through</div></article>
+        <article class="support-card"><span class="card-number">02 / SOFTWARE QUALITY</span><h3>Reproduce it.<br>Check the whole workflow.</h3><p>Perform functional, regression and user acceptance testing. Record defects in Jira, verify fixes, test APIs with Postman, and support Playwright automation while considering the effect on connected workflows.</p><div class="card-footer-label">Testing · Clear findings · Root-cause thinking</div></article>
+        <article class="support-card"><span class="card-number">03 / TECHNICAL JUDGMENT</span><h3>Think beyond<br>the immediate change.</h3><p>Compare implementation options, look for practical workarounds, and consider the effect on users, reliability and maintenance. Explain findings and limitations clearly to technical and non-technical colleagues.</p><div class="card-footer-label">Trade-offs · User needs · Business context</div></article>
+      </div>
+      <p class="experience-note">Professional experience: <strong>Escochecks Inc. / Escochex Payroll</strong> — IT administration, QA, automation and development contributions.</p>
+    </section>
 
-							<p class="m-0">Hi! I'm...</p>
-							<h1 id="hero-title-name" class="m-0 display-2">Jacyn Raquel</h1>
-							<h2 class="job-title-hero m-0">Full Stack</h2>
-							<h2 class="job-title-hero m-0">Web Developer</h2>
-							<p>A developer who is passionate about creating responsive, user-friendly websites and growing with every new challenge.</p>
-							<a href="#contact">
-								<button class="jacyn-button" type="button">Contact Me</button>
-							</a>
-							
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading heading-with-note"><div><p class="eyebrow">Selected work</p><h2 id="projects-title">Built around<br>everyday needs.</h2></div><p>Projects that connect problem-solving,<br>automation and usable software.</p></div>
+      <article class="pos-project" id="cafe-pos" aria-labelledby="pos-title">
+        <div class="pos-overview"><p class="eyebrow">Personal project · Outside employment</p><h3 id="pos-title">Café POS<span class="project-period">.</span></h3><p class="project-lead">A tablet-focused point-of-sale application for a single-branch café.</p><p>I built interfaces for menus, cart, checkout, transaction history, and owner/cashier workflows. I incorporated owner feedback and prepared user guides, keeping the day-to-day use of the system in mind.</p><ul class="tags" aria-label="Café POS technologies"><li>React</li><li>TypeScript</li><li>Express</li><li>MongoDB</li><li>Google Drive API</li></ul><p class="project-status"><span class="status-dot" aria-hidden="true"></span> Project overview only · Demo not publicly shared</p></div>
+        <div class="pos-details"><p class="eyebrow">My contribution</p><ol class="feature-list"><li><span aria-hidden="true">01</span><div><h4>Make the flow usable</h4><p>Tablet-focused product selection, cart and checkout, refined with feedback from the café owner.</p></div></li><li><span aria-hidden="true">02</span><div><h4>Support backup &amp; recovery</h4><p>Google Drive OAuth backup and recovery features, alongside transaction history.</p></div></li><li><span aria-hidden="true">03</span><div><h4>Work through the details</h4><p>Express/TypeScript API work with MongoDB/Mongoose, including product API debugging and input validation.</p></div></li></ol><p class="pos-approach">Built with AI-assisted development, with attention to reviewing the implementation and checking user workflows.</p></div>
+      </article>
+      <div class="automation-grid">
+        <article class="automation-card"><div class="automation-icon" aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></div><p class="eyebrow">Google Apps Script</p><h3>Form-to-email notifications</h3><p>Created an automation that sends a templated email to a user after they submit a form, reducing the need to send each notification manually.</p><div class="flow-label" aria-label="Workflow: form submission, script, template email"><span>Form submission</span><b aria-hidden="true">→</b><span>Script</span><b aria-hidden="true">→</b><span>Template email</span></div></article>
+        <article class="automation-card"><div class="automation-icon" aria-hidden="true">⇄</div><p class="eyebrow">Zapier</p><h3>Website &amp; Google integrations</h3><p>Connected website workflows with Google services using Zapier. This work developed my interest in connecting tools and removing repetitive steps from everyday processes.</p><p class="small-note">Focus: practical integrations and repeatable workflows.</p></article>
+      </div>
 
-						</div>
-						<div id="hero-image" class="col-md-6 col-sm-12 order-2 d-none d-md-inline-block">
-							<!-- Hero Image -->
-							<div>
-								<img src="./images/ellipse.png" class="img-fluid" id="hero-banner"/>
-								<img src="./images/jacyn-banner.png" class="img-fluid" id="hero-self-banner" />
-							</div>
-						</div>
-					</div>
-					<div id="mobile-hero" class="row d-inline-block d-md-none">
-						<!-- Mobile photo - Jacyn -->
-						<img src="./images/jacyn-mobile.png"/ class="img-fluid">
-					</div>
-				</hero>
-			</section>
-			<!-- END: HERO SECTION -->
+      <details class="web-work"><summary><span><span class="eyebrow">More of my work</span><strong>Websites &amp; interface design</strong></span><span class="expand-label">Explore projects <span aria-hidden="true">+</span></span></summary><p class="web-intro">A selection of website builds, React projects and design work from my original portfolio.</p><div class="website-grid">
+        <article class="website-card"><img src="./images/escochex-project.png" alt="Escochex payroll website homepage" loading="lazy" width="302" height="277"><div><p>Wix website development</p><h3>Escochex Website</h3><a href="https://www.escochex.com/" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a></div></article>
+        <article class="website-card"><img src="./images/daptime-project.png" alt="DapTime workforce management landing page" loading="lazy"><div><p>HTML · Sass · JavaScript</p><h3>DapTime Website</h3><a href="https://jacynraquel.github.io/daptime-landing-page-html/" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a></div></article>
+        <article class="website-card"><img src="./images/project4.png" alt="Bridge TCI website homepage" loading="lazy"><div><p>Wix website development</p><h3>Bridge TCI Website</h3><a href="https://www.bridge-tci.com/" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a></div></article>
+        <article class="website-card"><img src="./images/enmelbourne-project.png" alt="Every Nation Melbourne website homepage" loading="lazy"><div><p>Wix website development</p><h3>EN Melbourne Website</h3><a href="https://www.everynation.org.au/" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a></div></article>
+        <article class="website-card"><img src="./images/movie-react-app-project.png" alt="Movie web application interface" loading="lazy"><div><p>React application</p><h3>Movie Web App</h3><a href="https://movie-client-app-jacyn-raquels-projects.vercel.app/" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a></div></article>
+        <article class="website-card"><img src="./images/blog-app-project.png" alt="Blog web application interface" loading="lazy"><div><p>React application</p><h3>Blog Web App</h3><a href="https://blog-app-jacyn-raquels-projects.vercel.app/" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a></div></article>
+        <article class="website-card"><img src="./images/project1.png" alt="SmileFy landing page design" loading="lazy"><div><p>Interface design · Figma</p><h3>SmileFy Landing Page</h3><a href="https://www.figma.com/proto/0l7Hm0Tg13Ay5VOVznSphe/SmileFy-Funnel?node-id=1-8&amp;starting-point-node-id=1%3A8" target="_blank" rel="noopener noreferrer">View design <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a></div></article>
+        <article class="website-card"><img src="./images/project2.png" alt="DW Digital website page designs" loading="lazy"><div><p>Interface design · Figma</p><h3>DW Digital Website</h3><a href="https://www.figma.com/proto/FGsaOJCSg7z19vve1CxK9H/DW-Digital-Advantage-Redesign?node-id=42-507&amp;node-type=frame&amp;t=X7vizGSfrkGllVr2-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=42%3A507&amp;show-proto-sidebar=1" target="_blank" rel="noopener noreferrer">View design <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a></div></article>
+        <article class="website-card"><img src="./images/project3.png" alt="ThrillX sales landing page design" loading="lazy"><div><p>Interface design · Figma</p><h3>ThrillX Landing Page</h3><a href="https://www.figma.com/proto/TwrymKH24LxKlRob7jAab1/ThrillX-Sales-Letter-Landing-Page?node-id=1-2&amp;node-type=frame&amp;t=X7vizGSfrkGllVr2-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=1%3A2" target="_blank" rel="noopener noreferrer">View design <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a></div></article>
+        <article class="website-card"><img src="./images/project6.png" alt="MyVAadvantage website wireframe" loading="lazy"><div><p>Interface design · Figma</p><h3>MyVAadvantage Wireframe</h3><a href="https://www.figma.com/proto/t2Y7v4mCEI9AseH8eBNe7C/MyVAadvantage-Wireframe?node-id=3-3&amp;starting-point-node-id=3%3A3&amp;t=n6wxdlbQ5PSBNv0p-1" target="_blank" rel="noopener noreferrer">View design <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a></div></article>
+      </div></details>
+    </section>
 
-			<!-- START: PROJECT SECTION -->
-			<section id="projects" class="container-fluid col-10 offset-md-2 text-center p-0 bg-gray">
-				<content class="row p-0 mx-auto col-sm-12">
+    <section class="section tools-section" id="tools" aria-labelledby="tools-title"><div class="section-heading"><p class="eyebrow">Tools &amp; skills</p><h2 id="tools-title">A toolkit I keep growing.</h2><p>Practical experience across support, testing and development, with room to keep learning.</p></div><div class="tool-grid"><div><h3>Systems &amp; access</h3><ul><li>Windows &amp; macOS</li><li>Google Workspace</li><li>Microsoft 365 user support</li><li>Basic Entra ID / user access</li></ul></div><div><h3>Hosting &amp; automation</h3><ul><li>AWS hosting &amp; access support</li><li>DNS · HTTPS / SSL</li><li>Google Apps Script · Zapier</li><li>REST APIs · JSON</li></ul></div><div><h3>Quality &amp; delivery</h3><ul><li>Playwright · Postman</li><li>Functional, regression &amp; UAT</li><li>Jira · Git / GitHub</li><li>Claude · ChatGPT · GitHub Copilot</li></ul></div></div><p class="training-note"><strong>Education &amp; training</strong> BS Computer Engineering, AMA Computer College Lucena · Full-Stack (MERN) Web Development, Zuitt Coding Bootcamp</p></section>
 
-					<!-- title and subtitle of section -->
-					<div class="d-flex-column d-grid gap-1 p-3 mt-5">
-						<p class="section-subtitle mb-0 ">Check out some of my latest works</p>
-						<h2 class="section-title mb-0">Projects</h2>
-					</div>
-
-					<!-- Project Cards -->
-					<div class="w-75 row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mx-auto mb-5">
-						
-						<!-- 1. Escochex Website -->
-						<div class="col">
-							<div class="card">
-								<a href="https://www.escochex.com/" class="link-line-remove" target="_blank">
-									<img src="./images/escochex-project.png" class="card-img-top" alt="...">
-								<div class="card-body">
-									<p class="card-text">Wix Website Development</p>
-									<h5 class="card-title">Escochex Website</h5>
-								</div>
-								</a>
-								
-							</div>
-						</div>
-
-						<!-- 2. DapTime Website -->
-						<div class="col">
-							<div class="card">
-								<a href="https://jacynraquel.github.io/daptime-landing-page-html/" class="link-line-remove" target="_blank">
-									<img src="./images/daptime-project.png" class="card-img-top" alt="...">
-									<div class="card-body">
-										<p class="card-text">(HTML, SASS, JS) Web Development</p>
-										<h5 class="card-title">DapTime Website</h5>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<!-- 3. Bridge TCI Website -->
-						<div class="col">
-							<div class="card">
-								<a href="https://www.bridge-tci.com/" class="link-line-remove" target="_blank">
-									<img src="./images/project4.png" class="card-img-top" alt="...">
-									<div class="card-body">
-										<p class="card-text">Wix Website Development</p>
-										<h5 class="card-title">Bridge TCI Website</h5>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<!-- 4. Every Nation Melbourne Website -->
-						<div class="col">
-							<div class="card">
-								<a href="https://www.everynation.org.au/" class="link-line-remove" target="_blank">
-									<img src="./images/enmelbourne-project.png" class="card-img-top" alt="...">
-									<div class="card-body">
-										<p class="card-text">Wix Website Development</p>
-										<h5 class="card-title">EN Melbourne Website</h5>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<!-- 4. Movie React App -->
-						<div class="col">
-							<div class="card">
-								<a href="https://movie-client-app-jacyn-raquels-projects.vercel.app/" class="link-line-remove" target="_blank">
-									<img src="./images/movie-react-app-project.png" class="card-img-top" alt="...">
-									<div class="card-body">
-										<p class="card-text">React App Development</p>
-										<h5 class="card-title">Movie Web App</h5>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<!-- 5. Blog React App -->
-						<div class="col">
-							<div class="card">
-								<a href="https://blog-app-jacyn-raquels-projects.vercel.app/" class="link-line-remove" target="_blank">
-									<img src="./images/blog-app-project.png" class="card-img-top" alt="...">
-									<div class="card-body">
-										<p class="card-text">React App Development</p>
-										<h5 class="card-title">Blog Web App</h5>
-									</div>
-								</a>
-							</div>
-						</div>
-
-						<!-- 6. Smilefy Funnel Design -->
-						<div class="col">
-							<div class="card">
-								<a href="https://www.figma.com/proto/0l7Hm0Tg13Ay5VOVznSphe/SmileFy-Funnel?node-id=1-8&starting-point-node-id=1%3A8" class="link-line-remove" target="_blank">
-									<img src="./images/project1.png" class="card-img-top" alt="...">
-								<div class="card-body">
-									<p class="card-text">UX Web Design</p>
-									<h5 class="card-title">Landing Page</h5>
-								</div>
-								</a>
-							</div>
-						</div>
-
-						<!-- 7. DW Digital Design -->
-						<div class="col">
-							<div class="card">
-								<a href="https://www.figma.com/proto/FGsaOJCSg7z19vve1CxK9H/DW-Digital-Advantage-Redesign?node-id=42-507&node-type=frame&t=X7vizGSfrkGllVr2-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=42%3A507&show-proto-sidebar=1" class="link-line-remove" target="_blank">
-									<img src="./images/project2.png" class="card-img-top" alt="...">
-									<div class="card-body">
-										<p class="card-text">UX Web Design</p>
-										<h5 class="card-title">Website Pages</h5>
-									</div>
-								</a>	
-							</div>
-						</div>
-
-						<!-- 8. Thrillx Figma Design -->
-						<div class="col">
-							<div class="card">
-								<a href="https://www.figma.com/proto/TwrymKH24LxKlRob7jAab1/ThrillX-Sales-Letter-Landing-Page?node-id=1-2&node-type=frame&t=X7vizGSfrkGllVr2-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2" class="link-line-remove" target="_blank">
-									<img src="./images/project3.png" class="card-img-top" alt="...">
-									<div class="card-body">
-										<p class="card-text">UX Web Design</p>
-										<h5 class="card-title">Landing Page</h5>
-									</div>
-								</a>
-								
-							</div>
-						</div>
-
-						<!-- 9. MyVAAdvantage Figma Design -->
-						<div class="col">
-							<div class="card">
-								<a href="https://www.figma.com/proto/t2Y7v4mCEI9AseH8eBNe7C/MyVAadvantage-Wireframe?node-id=3-3&starting-point-node-id=3%3A3&t=n6wxdlbQ5PSBNv0p-1" class="link-line-remove" target="_blank">
-									<img src="./images/project6.png" class="card-img-top" alt="...">
-									<div class="card-body">
-										<p class="card-text">UX Web Design</p>
-										<h5 class="card-title">Landing Page</h5>
-									</div>
-								</a>
-								
-							</div>
-						</div>
-					</div>
-				</content>
-			</section>
-			<!-- END: PROJECT SECTION -->
-
-			<!-- START: TOOL SECTION -->
-
-			<section id="tools" class="container col-10 offset-md-2 text-center p-0">
-
-				<!-- title and subtitle of section -->
-				<div class="d-flex-column d-grid gap-1 p-3 mt-5 col-sm-12">
-					<p class="section-subtitle mb-0 ">The instruments I used to create these projects</p>
-					<h2 class="section-title mb-0">Tools</h2>
-				</div>
-
-				<!-- Content -->
-				<content class="container-fluid">
-
-					<!-- Website Building Platforms -->
-					<div class="row">
-						<div class="col-12 mb-sm-3 col-md-4">
-							<img src="./images/wix.png" class="img-fluid" alt="Wix">
-						</div>
-						<div class="col-12 mb-sm-3 col-md-4">
-							<img src="./images/figma.png" class="img-fluid" alt="Figma">
-						</div>
-						<div class="col-12 mb-sm-3 col-md-4">
-							<img src="./images/webflow.png" class="img-fluid" alt="Webflow">
-						</div>
-					</div>
-
-					<!-- Basic Coding Languages -->
-					<div class="row">
-						<!-- 1. HTML -->
-						<div class="col-12 mb-sm-3 col-md-4">
-							<img src="./images/html.png" class="img-fluid" alt="HTML">
-						</div>
-
-						<!-- 2. CSS -->
-						<div class="col-12 mb-sm-3 col-md-4">
-							<img src="./images/css.png" class="img-fluid" alt="CSS">
-						</div>
-
-						<!-- 3. JS -->
-						<div class="col-12 mb-sm-3 col-md-4">
-							<img src="./images/JS.png" class="img-fluid" style="width:5rem;" alt="JavaScript">
-						</div>
-					</div>
-
-					<!-- Frameworks -->
-					<div class="row">
-
-						<!-- 1. Bootstrap -->
-						<div class="col-12 mb-sm-3 col-md-4">
-							<img src="./images/bootstrap.png" class="img-fluid w-25" alt="Bootstrap - CSS framework">
-						</div>
-
-						<!-- 2. Express.js -->
-						<div class="col-12 mb-sm-3 col-md-4">
-							<img src="./images/node-express-js.png" class="img-fluid w-50" alt="Express.js - JS framework (Backend)">
-						</div>
-
-						<!-- 3. React.js -->
-						<div class="col-12 mb-sm-3 col-md-4">
-							<img src="./images/react-js.png" class="img-fluid" style="width:10rem;" alt="React.js - JS framework (Frontend)">
-						</div>
-
-					</div>
-
-					<div class="row">
-						<!-- 4. Sass -->
-						<div class="col-12 mb-sm-3 col-md-4 mx-auto">
-							<img src="./images/sass.png" class="img-fluid" style="width:8rem;" alt="sass - css framework">
-						</div>
-					</div>
-					
-					
-				</content>
-			</section>
-			<!-- END: TOOL SECTION -->
-
-			<!-- START: CONTACT SECTION -->
-			<section id="contact" class="container-fluid col-10 offset-md-2 text-center p-0 bg-gray mb-3">
-				<!-- title and subtitle of section -->
-				<div class="d-flex-column d-grid gap-1 p-3 my-5">
-					<p class="section-subtitle mb-0 ">Let's connect</p>
-					<h2 class="section-title mb-0">Contact Me</h2>
-				</div>
-
-				<!-- Content -->
-				<content class="row h-100 pb-5">
-
-					<!-- Main form -->
-					<div class="col-12 col-md-6 order-sm-1 mb-sm-3">
-						<img src="./images/shaking hands.png" class="img-fluid">
-					</div>
-					<div class="col-12 col-md-5 order-sm-2 text-start border p-5 shadow rounded-3">
-						<!-- Contact Form -->
-						<!-- Form-titles and subtitles -->
-						<div class="mb-3 d-grid gap-2">
-							<h5 id="form-title">If you like what you see, let's work together</h5>
-							<p id="form-subtitle">Send me a message. I'd love to discuss how I can help bring your ideas to life.</p>
-						</div>
-
-						<form id="contactForm">
-						  <!-- Form inputs with name= attributes -->
-
-						  <!-- Disable captcha (optional) -->
-						    <input type="hidden" name="_captcha" value="false">
-						    
-						    <!-- Optional: Redirect to a thank-you page -->
-						    <!-- <input type="hidden" name="_next" value="https://jacyn-raquel.github.io/webportfolio/thankyou.html"> -->
-
-						    <!-- Optional: Customize subject line -->
-						    <input type="hidden" name="_subject" value="New Contact Form Submission from Portfolio!">
-						  <div class="row g-3 mb-3">
-								<div class="col">
-									<label for="firstName" class="form-label">First Name</label>
-									<input name="firstName" id="firstName" type="text" class="form-control" aria-label="First name" required autocomplete>
-								</div>
-								<div class="col">
-									<label for="lastName" class="form-label">Last Name</label>
-									<input id="lastName" name="lastName" type="text" class="form-control"aria-label="Last name" required autocomplete>
-								</div>
-							</div>
-							<div class="mb-3">
-								<label for="email" class="form-label">Email address</label>
-								<input name="email" type="email" class="form-control" id="email" aria-describedby="emailHelp" required autocomplete>
-								<div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
-							</div>
-							<div class="mb-3">
-								<label for="message" class="form-label d-block">Send your message here</label>
-								<textarea name="message" id="message" class="w-100" required></textarea>
-							</div>
-							<div class="mb-3 form-check">
-								<input name="checkbox" type="checkbox" class="form-check-input" id="checkbox">
-								<label class="form-check-label" for="checbox">I confirm that this inquiry is genuine and relevant to a website project or collaboration.</label>
-							</div>
-
-						  <button class="btn jacyn-button w-100" type="submit">Send</button>
-						</form>
-
-
-						<!-- <form>
-							  Name
-							<div class="row g-3 mb-3">
-								<div class="col">
-									<label for="first-name" class="form-label">First Name</label>
-									<input id="first-name" type="text" class="form-control" aria-label="First name" required autocomplete>
-								</div>
-								<div class="col">
-									<label for="last-name" class="form-label">Last Name</label>
-									<input id="last-name" type="text" class="form-control"aria-label="Last name" required autocomplete>
-								</div>
-							</div>
-							Email
-							<div class="mb-3">
-								<label for="exampleInputEmail1" class="form-label">Email address</label>
-								<input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" required autocomplete>
-								<div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
-							</div>
-							<div class="mb-3">
-								<label for="message" class="form-label d-block">Send your message here</label>
-								<textarea id="message" class="w-100" required></textarea>
-							</div>
-							<div class="mb-3 form-check">
-								<input type="checkbox" class="form-check-input" id="checkbox">
-								<label class="form-check-label" for="exampleCheck1">I confirm that this inquiry is genuine and relevant to a website project or collaboration.</label>
-							</div>
-
-							Button trigger modal
-							<button type="submit" class="btn jacyn-button w-100" data-bs-toggle="modal" data-bs-target="#exampleModal">
-								Send
-							</button>
-						</form> -->
-
-						<!-- Modal -->
-						<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-							<div class="modal-dialog">
-								<div class="modal-content">
-									<div class="modal-header">
-										<h5 class="modal-title" id="exampleModalLabel">Contact Me Form</h5>
-										<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-									</div>
-									<div class="modal-body">
-										Your Inquiry is successfully sent. Please anticipate a response within 24-48 hours.
-									</div>
-									<div class="modal-footer">
-										<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</content>
-			</section>
-			<!-- END: CONTACT SECTION -->
-		</div>
-
-		<!-- FOOTER SECTION -->
-		<div id="footer" class="text-center p-3 text-white col-12 col-md-10 offset-md-2">
-			Copyright 2024 - Jacyn Raquel. All Rights Reserved.
-		</div>
-
-	</div>
-	<!-- END OVERALL CONTAINER -->
-
-
-	<!-- Bootstrap JS Bundle -->
-	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-
-	<!-- Email Notification JS -->
-	
-	<script>
-		const form = document.getElementById("contactForm");
-		const submitBtn = form.querySelector("button");
-		const scriptURL = "https://script.google.com/macros/s/AKfycbxCTmE-oQqpgWmrUcE55Wk_bRhJwT7l7pLhR4FOLaCWEUwPiv1hYPjRTFN-rMAqoZL6FQ/exec"; // Replace this
-
-		form.addEventListener("submit", function (e) {
-		  e.preventDefault();
-
-		  submitBtn.disabled = true;
-		  const originalText = submitBtn.innerHTML;
-		  submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span> Sending...';
-
-		  const formData = new FormData(form);
-		  
-		  fetch(scriptURL, {
-		    method: "POST",
-		    body: formData,
-		    mode: "no-cors"
-		  })
-		  .then(() => {
-		    const modal = new bootstrap.Modal(document.getElementById("exampleModal"));
-		    modal.show();
-		    form.reset();
-		    submitBtn.disabled = false;
-		    submitBtn.innerHTML = originalText;
-		  })
-		  .catch((error) => {
-		    console.error("Error!", error.message);
-		    alert("Submission failed. Please try again.");
-		    submitBtn.disabled = false;
-		    submitBtn.innerHTML = originalText;
-		  });
-		});
-	</script>
-
+    <footer class="contact-section" id="contact"><p class="eyebrow">Let’s connect</p><h2>Have a problem<br>we can work through?</h2><p>I’m open to opportunities in IT support, software QA and automation where I can contribute, keep learning, and help a team work better.</p><a class="email-link" href="mailto:jacynraquel@gmail.com">jacynraquel@gmail.com <span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></span></a><div class="footer-bottom"><span>© 2026 Jacyn Raquel · Philippines</span><a href="#home">Back to top ↑</a></div></footer>
+  </main>
 </body>
 </html>
